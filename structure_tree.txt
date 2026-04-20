@@ -1,0 +1,18 @@
+Directory_Structure
+├── README.md
+├── compose.yaml
+├── crawling_data
+├── data_for_mySQL
+├── init
+│   └── 01-grants.sql
+├── mysql_data
+├── streamlit_app
+│   ├── app.py
+│   ├── data
+│   │   ├── oil_price_2weeks.csv
+│   │   ├── test_csv_faq.txt
+│   │   └── test_csv_faq_kia.txt
+│   ├── dockerfile
+│   ├── pyproject.toml
+│   └── uv.lock
+└── structure_tree.txt

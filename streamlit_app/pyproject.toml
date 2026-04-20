@@ -1,0 +1,13 @@
+[project]
+name = "my-streamlit"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit",
+    "requests",
+    "plotly",
+    "pymysql",
+    "pandas",
+    "pydeck",
+    "cryptography",
+]
